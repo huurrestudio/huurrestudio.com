@@ -124,6 +124,7 @@ p { margin: 0 0 1em; }
 section { padding: clamp(56px, 8vw, 104px) 0; }
 .section-head { max-width: 40em; margin-bottom: 40px; }
 section.flush-top { padding-top: 0; }
+section.shelf + section.shelf { padding-top: 0; }   /* Games, then Apps: one rhythm, not two big gaps */
 .rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
 
 /* ---------- game banner: one component for every game ----------
@@ -198,6 +199,32 @@ a.badge-store svg { color: var(--g-accent); }
 .game--disc-golf-wilds::before { /* a faint flight line arcing behind the screenshots */
   background-image: radial-gradient(circle at 76% 34%, transparent 0 31%, rgba(255,177,122,.16) 31.3% 31.8%, transparent 32.1%);
   mask-image: radial-gradient(ellipse at 72% 40%, #000 25%, transparent 70%);
+}
+/* music apps: each keeps its app icon's colour */
+/* kalimba: the icon's sunset, violet sky into coral, dusky pine at the bottom */
+.game--kalimba { --g-bg: linear-gradient(172deg, #7A4AAE 0%, #A94C8C 38%, #C25A66 66%, #5A2F4E 100%); --g-ink: #fff; --g-dim: rgba(255,255,255,.9);
+  --g-accent: #FFD08A; --g-accent-ink: #3A1A08; --g-line: rgba(255,255,255,.34); --g-title-font: "Fraunces", Georgia, serif; --g-title: #FFF1DC; }
+.game--kalimba .game-title { font-style: italic; font-weight: 400; text-shadow: 0 .04em .2em rgba(60,20,40,.35); }
+.game--kalimba::before { /* low sun glow and a faint halo arc, as in the icon */
+  background-image:
+    radial-gradient(ellipse 60% 45% at 70% 78%, rgba(255,170,100,.38), transparent 70%),
+    radial-gradient(circle at 70% 70%, transparent 0 39%, rgba(255,235,220,.16) 39.3% 39.8%, transparent 40.1%);
+}
+.game--ocarina { --g-bg: linear-gradient(165deg, #1FBFB8 0%, #0E8C92 55%, #075A6B 100%); --g-ink: #fff; --g-dim: rgba(255,255,255,.88);
+  --g-accent: #FFB27A; --g-accent-ink: #3A1405; --g-line: rgba(255,255,255,.3); --g-title-font: "Outfit", var(--font); --g-title: #FFF3E6; }
+.game--ocarina .game-title { font-weight: 900; }
+/* harmonica: the icon's midnight blue with gold light trails and silver */
+.game--harmonica { --g-bg: linear-gradient(165deg, #22417F 0%, #142B5E 50%, #0A1736 100%); --g-ink: #fff; --g-dim: rgba(232,238,250,.86);
+  --g-accent: #F2C46D; --g-accent-ink: #241604; --g-line: rgba(214,226,250,.3); --g-title-font: "Space Grotesk", var(--font); --g-title: #F6E7C6; }
+.game--harmonica .game-title { text-transform: uppercase; letter-spacing: -.02em; }
+.game--harmonica::before { /* sweeping gold trails and a few glints */
+  background-image:
+    radial-gradient(ellipse 140% 70% at 85% 120%, transparent 0 60%, rgba(242,196,109,.30) 60.3% 60.8%, transparent 61.3%),
+    radial-gradient(ellipse 150% 80% at 95% 130%, transparent 0 64%, rgba(242,196,109,.16) 64.3% 64.7%, transparent 65.1%),
+    radial-gradient(ellipse 120% 60% at 10% -20%, transparent 0 62%, rgba(150,190,255,.14) 62.3% 62.8%, transparent 63.2%),
+    radial-gradient(circle at 78% 22%, rgba(255,220,150,.7) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 88% 48%, rgba(190,215,255,.7) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 62% 12%, rgba(255,220,150,.5) 0 1px, transparent 2px);
 }
 .game--goat-bash::before { /* soft sunburst behind the screenshots */
   background-image: repeating-conic-gradient(from 0deg at 72% 38%, rgba(255,214,110,.10) 0deg 9deg, transparent 9deg 18deg);

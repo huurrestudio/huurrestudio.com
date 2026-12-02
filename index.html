@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Lilita+One&family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@900&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=d236c60b64">
+<link rel="stylesheet" href="/assets/site.css?v=78c3076f4b">
 <script src="/assets/site.js?v=861329c727" defer></script>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -48,6 +48,24 @@
           <li class="menu-all"><a href="/#games">All games</a></li>
         </ul>
       </details>
+      <details class="menu">
+        <summary>Apps <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="menu-list">
+          <li><a href="/kalimba/">
+            <img src="/assets/kalimba/icon.png" width="256" height="256" alt="">
+            <span><strong>Kalimba</strong><small>Songs, Tabs &amp; Tuner</small></span>
+          </a></li>
+          <li><a href="/ocarina/">
+            <img src="/assets/ocarina/icon.png" width="256" height="256" alt="">
+            <span><strong>Ocarina</strong><small>Songs &amp; Fingerings</small></span>
+          </a></li>
+          <li><a href="/harmonica/">
+            <img src="/assets/harmonica/icon.png" width="256" height="256" alt="">
+            <span><strong>Harmonica</strong><small>Tabs &amp; Bend Trainer</small></span>
+          </a></li>
+          <li class="menu-all"><a href="/#apps">All apps</a></li>
+        </ul>
+      </details>
       <a href="/support/">Support</a>
     </nav>
   </div>
@@ -66,6 +84,8 @@
         <div class="btns">
           <a class="btn btn-primary" href="#games">See our games
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#apps">See our apps
           </a>
           <a class="btn btn-ghost" href="mailto:hello@huurrestudio.com">Say hello</a>
         </div>
@@ -87,7 +107,7 @@
 
   <hr class="rule">
 
-  <section id="games" aria-labelledby="games-title">
+  <section id="games" class="shelf" aria-labelledby="games-title">
     <div class="wrap">
       <div class="section-head">
         <h2 id="games-title">Games</h2>
@@ -135,14 +155,14 @@
       <article class="game game--disc-golf-wilds" aria-labelledby="disc-golf-wilds-title">
         <div class="game-text">
           <img class="game-icon" src="/assets/disc-golf-wilds/icon.png" width="256" height="256" alt="">
-          <p class="eyebrow">Coming soon · Android, then iOS</p>
+          <p class="eyebrow">Out now on Android · iOS coming soon</p>
           <h3 id="disc-golf-wilds-title" class="game-title">Disc Golf<br>Wilds</h3>
           <p class="game-sub">3D Disc Golf</p>
           <p class="game-summary">Real disc golf in 3D. Pull, tilt and let go, and watch your disc turn and fade like the real thing through parkland, spruce forest and granite coast.</p>
           <ul class="chips" aria-label="Highlights"><li>Real flight physics</li><li>27 holes</li><li>13 languages</li></ul>
           <div class="btns">
             <a class="btn btn-primary" href="/disc-golf-wilds/">Learn more</a>
-            <span class="badge-soon" role="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7.5v7M9 11.5l3 3 3-3"/></svg><span>Coming soon<small>on Google Play, then the App Store</small></span></span>
+            <a class="badge-soon badge-store" href="https://play.google.com/store/apps/details?id=com.huurrestudio.discgolfwilds" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.6v16.8c0 .8.9 1.3 1.6.9l14.1-8.4c.7-.4.7-1.4 0-1.8L6.6 2.7C5.9 2.3 5 2.8 5 3.6z"/></svg><span>Get it on Google Play<small>iOS coming soon</small></span></a>
           </div>
         </div>
         <div class="shots shots--portrait">
@@ -154,13 +174,82 @@
       </div>
     </div>
   </section>
+
+  <section id="apps" class="shelf" aria-labelledby="apps-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="apps-title">Apps</h2>
+      </div>
+      <div class="game-list">
+      <article class="game game--kalimba" aria-labelledby="kalimba-title">
+        <div class="game-text">
+          <img class="game-icon" src="/assets/kalimba/icon.png" width="256" height="256" alt="">
+          <p class="eyebrow">Out now on Android</p>
+          <h3 id="kalimba-title" class="game-title">Kalimba</h3>
+          <p class="game-sub">Songs, Tabs &amp; Tuner</p>
+          <p class="game-summary">A 17-key kalimba, a song book and a tuner in one. Learn songs in number tabs on screen or on your own kalimba: the app hears every note you play.</p>
+          <ul class="chips" aria-label="Highlights"><li>Hears your kalimba</li><li>30 songs</li><li>Free tuner</li></ul>
+          <div class="btns">
+            <a class="btn btn-primary" href="/kalimba/">Learn more</a>
+            <a class="badge-soon badge-store" href="https://play.google.com/store/apps/details?id=com.huurrestudio.kalimba" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.6v16.8c0 .8.9 1.3 1.6.9l14.1-8.4c.7-.4.7-1.4 0-1.8L6.6 2.7C5.9 2.3 5 2.8 5 3.6z"/></svg><span>Get it on Google Play<small>Free on Android</small></span></a>
+          </div>
+        </div>
+        <div class="shots shots--portrait">
+          <div class="shot"><img src="/assets/kalimba/play.jpg" width="720" height="1558" alt="Kalimba: a 17-key kalimba in koa wood with steel tines, number tabs engraved on the tines and a round sound hole."></div>
+          <div class="shot"><img src="/assets/kalimba/song.jpg" width="720" height="1558" alt="Kalimba: Hot Cross Buns in number tabs, with the next tine glowing on the kalimba below." loading="lazy"></div>
+          <div class="shot"><img src="/assets/kalimba/tuner.jpg" width="720" height="1558" alt="The kalimba tuner: tine 1 (C4) in tune, two cents sharp, with the 17 tines below." loading="lazy"></div>
+        </div>
+      </article>
+
+      <article class="game game--ocarina" aria-labelledby="ocarina-title">
+        <div class="game-text">
+          <img class="game-icon" src="/assets/ocarina/icon.png" width="256" height="256" alt="">
+          <p class="eyebrow">Out now on Android</p>
+          <h3 id="ocarina-title" class="game-title">Ocarina</h3>
+          <p class="game-sub">Songs &amp; Fingerings</p>
+          <p class="game-summary">Learn the 12-hole ocarina: every fingering, 30 songs you can play on your own ocarina while the app listens, and a breath tuner. For Alto, Soprano and Bass in C, F and G.</p>
+          <ul class="chips" aria-label="Highlights"><li>Hears your ocarina</li><li>30 songs</li><li>Breath tuner</li></ul>
+          <div class="btns">
+            <a class="btn btn-primary" href="/ocarina/">Learn more</a>
+            <a class="badge-soon badge-store" href="https://play.google.com/store/apps/details?id=com.huurrestudio.ocarina" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.6v16.8c0 .8.9 1.3 1.6.9l14.1-8.4c.7-.4.7-1.4 0-1.8L6.6 2.7C5.9 2.3 5 2.8 5 3.6z"/></svg><span>Get it on Google Play<small>Free on Android</small></span></a>
+          </div>
+        </div>
+        <div class="shots shots--portrait">
+          <div class="shot"><img src="/assets/ocarina/play.jpg" width="720" height="1558" alt="Ocarina: a terracotta 12-hole ocarina showing the fingering for C above two rows of note keys."></div>
+          <div class="shot"><img src="/assets/ocarina/song.jpg" width="720" height="1558" alt="Ocarina: Hot Cross Buns on the on-screen ocarina, with yellow rings on the holes to cover and a Blow button." loading="lazy"></div>
+          <div class="shot"><img src="/assets/ocarina/tuner.jpg" width="720" height="1558" alt="The ocarina breath tuner: A in tune, two cents sharp, with a Steady light and the fingering for the note it hears." loading="lazy"></div>
+        </div>
+      </article>
+
+      <article class="game game--harmonica" aria-labelledby="harmonica-title">
+        <div class="game-text">
+          <img class="game-icon" src="/assets/harmonica/icon.png" width="256" height="256" alt="">
+          <p class="eyebrow">Out now on Android</p>
+          <h3 id="harmonica-title" class="game-title">Harmonica</h3>
+          <p class="game-sub">Tabs &amp; Bend Trainer</p>
+          <p class="game-summary">A realistic 10-hole harmonica that teaches you songs, tabs and bends. Play on your own harmonica while the app listens, or on screen, in any key.</p>
+          <ul class="chips" aria-label="Highlights"><li>Hears your harmonica</li><li>38 songs</li><li>Bend trainer</li></ul>
+          <div class="btns">
+            <a class="btn btn-primary" href="/harmonica/">Learn more</a>
+            <a class="badge-soon badge-store" href="https://play.google.com/store/apps/details?id=com.huurrestudio.harmonica" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.6v16.8c0 .8.9 1.3 1.6.9l14.1-8.4c.7-.4.7-1.4 0-1.8L6.6 2.7C5.9 2.3 5 2.8 5 3.6z"/></svg><span>Get it on Google Play<small>Free on Android</small></span></a>
+          </div>
+        </div>
+        <div class="shots shots--portrait">
+          <div class="shot"><img src="/assets/harmonica/play.jpg" width="720" height="1558" alt="Harmonica: a chrome 10-hole harmonica with blow notes above the comb and draw notes below; the -4&#x27; bend is playing."></div>
+          <div class="shot"><img src="/assets/harmonica/song.jpg" width="720" height="1558" alt="Harmonica: Oh! Susanna in harmonica tabs, played on your own harmonica while the app listens." loading="lazy"></div>
+          <div class="shot"><img src="/assets/harmonica/bends.jpg" width="720" height="1558" alt="The bend trainer: a live pitch line bending down from -4 to the -4&#x27; target. You hit the bend!" loading="lazy"></div>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <p style="margin:0">© 2026 Huurre Studio · <a href="mailto:hello@huurrestudio.com">hello@huurrestudio.com</a></p>
     <nav aria-label="Footer">
-      <a href="/#games">Games</a>
+      <a href="/#games">Games</a><a href="/#apps">Apps</a>
       <a href="/support/">Support</a>
       <a href="/privacy/">Privacy Policy</a>
     </nav>
