@@ -233,6 +233,18 @@ a.badge-store svg { color: var(--g-accent); }
     radial-gradient(circle at 88% 48%, rgba(190,215,255,.7) 0 1.5px, transparent 2.5px),
     radial-gradient(circle at 62% 12%, rgba(255,220,150,.5) 0 1px, transparent 2px);
 }
+/* guzheng: misty jade mountains at dusk, plum blossom and a lacquer-red gold */
+.game--guzheng { --g-bg: linear-gradient(168deg, #2E5A57 0%, #1B3B3D 48%, #0F2327 100%); --g-ink: #fff; --g-dim: rgba(232,244,240,.88);
+  --g-accent: #F2A7B8; --g-accent-ink: #3A0D18; --g-line: rgba(220,240,232,.3); --g-title-font: "Fraunces", Georgia, serif; --g-title: #FFF1DC; }
+.game--guzheng .game-title { font-style: italic; font-weight: 400; }
+.game--guzheng::before { /* a low gold sun in the mist */
+  background-image: radial-gradient(ellipse 55% 40% at 78% 30%, rgba(255,205,130,.26), transparent 70%); }
+/* koto: a sunset behind the pagoda, deep violet night and sakura pink */
+.game--koto { --g-bg: linear-gradient(170deg, #4A2C5E 0%, #2E1E48 50%, #170F2A 100%); --g-ink: #fff; --g-dim: rgba(240,232,250,.88);
+  --g-accent: #F6A6C1; --g-accent-ink: #3A0B1F; --g-line: rgba(240,226,250,.3); --g-title-font: "Fraunces", Georgia, serif; --g-title: #FFE6D6; }
+.game--koto .game-title { font-style: italic; font-weight: 400; }
+.game--koto::before { /* the setting sun */
+  background-image: radial-gradient(circle at 76% 34%, rgba(255,150,80,.42) 0 9%, rgba(255,120,80,.16) 22%, transparent 48%); }
 .game--goat-bash::before { /* soft sunburst behind the screenshots */
   background-image: repeating-conic-gradient(from 0deg at 72% 38%, rgba(255,214,110,.10) 0deg 9deg, transparent 9deg 18deg);
   mask-image: radial-gradient(ellipse at 72% 40%, #000 20%, transparent 70%);
