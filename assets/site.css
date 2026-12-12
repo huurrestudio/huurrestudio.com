@@ -202,6 +202,13 @@ a.badge-store svg { color: var(--g-accent); }
 }
 /* music apps: each keeps its app icon's colour */
 /* kalimba: the icon's sunset, violet sky into coral, dusky pine at the bottom */
+.game--farkle { --g-bg: linear-gradient(165deg, #1F5E5A 0%, #15423F 48%, #241A12 100%); --g-ink: #FFF8EC; --g-dim: rgba(255,248,236,.86);
+  --g-accent: #E9B44C; --g-accent-ink: #2A1A06; --g-line: rgba(233,180,76,.32); --g-title-font: Georgia, "Times New Roman", serif; --g-title: #F6E6C4; }
+.game--farkle .game-title { font-weight: 700; letter-spacing: -.01em; text-shadow: 0 .04em .2em rgba(0,0,0,.35); }
+.game--farkle::before { /* a gold ring glowing behind the dice, as in the icon */
+  background-image:
+    radial-gradient(ellipse 55% 40% at 72% 72%, rgba(233,180,76,.22), transparent 70%),
+    radial-gradient(circle at 72% 66%, transparent 0 33%, rgba(233,180,76,.22) 33.3% 33.8%, transparent 34.2%); }
 .game--kalimba { --g-bg: linear-gradient(172deg, #7A4AAE 0%, #A94C8C 38%, #C25A66 66%, #5A2F4E 100%); --g-ink: #fff; --g-dim: rgba(255,255,255,.9);
   --g-accent: #FFD08A; --g-accent-ink: #3A1A08; --g-line: rgba(255,255,255,.34); --g-title-font: "Fraunces", Georgia, serif; --g-title: #FFF1DC; }
 .game--kalimba .game-title { font-style: italic; font-weight: 400; text-shadow: 0 .04em .2em rgba(60,20,40,.35); }

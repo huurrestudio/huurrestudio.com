@@ -23,7 +23,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 BASE = 'https://huurrestudio.com'
 EMAIL = 'hello@huurrestudio.com'
-UPDATED = '28 November 2026'
+UPDATED = '12 December 2026'
 FONTS = ('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400'
          '&family=Lilita+One&family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@900&family=Space+Grotesk:wght@700&display=swap')
 
@@ -169,6 +169,48 @@ GAMES = [
         ],
     },
 
+    {
+        'slug': 'farkle',
+        'name': 'Farkle',
+        'title_html': 'Farkle',
+        'subtitle': 'Classic Dice Game',
+        'audience': 'teen',
+        'status': 'Coming soon to Android',
+        'store_note': 'Android',
+        'summary': 'The classic push-your-luck dice game. Roll six dice, set aside the scorers, and bank your points before a Farkle wipes out the turn.',
+        'chips': ['Real 3D dice', '9 AI rivals', 'Pass &amp; play'],
+        'shots': 'portrait',
+        'images': [
+            ('play.jpg', 720, 1558, 'Farkle: six dice on a wooden tray, four of them set aside for 1,050 points this turn, with Bank and Roll buttons below.'),
+            ('rivals.jpg', 720, 1558, 'New game: choose one to three AI rivals, from easy-going Pip and sensible Moss to Rook, who plays the odds exactly.'),
+            ('daily.jpg', 720, 1558, 'Daily 10: turn 4 of 10, the same dice for everyone, with 600 points set aside this turn.'),
+        ],
+        'gallery_extra': [
+            ('pass.jpg', 720, 1558, 'Pass &amp; play: pass the phone to Ben, who leads with 5,650 points against Ann and Cleo.'),
+            ('style.jpg', 720, 1558, 'Style: wooden trays in oak, maple, walnut and rosewood, and ivory, obsidian, jade and brass dice.'),
+            ('scoring.jpg', 720, 1558, 'The scoring table: every Farkle combination, from a single 5 for 50 points to two triplets for 2,500.'),
+        ],
+        'og_image': '/assets/farkle/og.jpg',
+        'features': [
+            ('Push your luck', 'Roll again for more, or bank your points before a Farkle wipes out the whole turn. Score with all six dice and you roll them all again.'),
+            ('Rivals and friends', 'Nine AI rivals from easy-going Pip to Rook, or pass the phone around with two to four players.'),
+            ('Your house rules', 'Classic or traditional scoring, 5,000 or 10,000 points, an opening minimum and the three-Farkle penalty.'),
+        ],
+        'details': [
+            ('Genre', 'Dice game'),
+            ('Players', '1 against AI, or 2–4 on one phone'),
+            ('Age', '13 and over'),
+            ('Price', 'Free, with ads between games'),
+            ('Languages', 'English'),
+            ('Account', 'None needed; progress stays on your device'),
+        ],
+        'faq': [
+            ('How do I play?', '<p>Tap the dice to throw them. Tap scoring dice to set them aside, then <strong>Roll</strong> the rest for more points or <strong>Bank</strong> to keep them. A roll with nothing that scores is a Farkle: you lose that turn\'s points.</p>'),
+            ('What scores?', '<p>Each 1 is 100 and each 5 is 50; three of a kind, straights, three pairs and more score higher. Tap <strong>?</strong> during a game, or open <strong>Rules</strong>, for the full table.</p>'),
+            ('Can I change the rules?', '<p>Yes: <strong>Settings → House rules</strong> sets the scoring, the target, the points needed to get on the board and the three-Farkle penalty. Changes apply from your next game.</p>'),
+            ('How do I change my ad choices?', '<p>In the game: <strong>Settings → Privacy options</strong> (where available). On Android: <strong>Settings → Google → Ads</strong>. See the <a href="/privacy/#teen-games">privacy policy</a>.</p>'),
+        ],
+    },
     # Music apps ('kind': 'app'): same layout, and the privacy policy's microphone section applies.
     {
         'slug': 'kalimba',
