@@ -7,101 +7,64 @@
 <meta name="description" content="This page does not exist.">
 <link rel="canonical" href="https://huurrestudio.com/404.html">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Huurre Studio">
 <meta property="og:title" content="Page not found | Huurre Studio">
 <meta property="og:description" content="This page does not exist.">
 <meta property="og:image" content="https://huurrestudio.com/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F4F7F9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A111B" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Lilita+One&family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@900&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=74bc78bf6d">
-<script src="/assets/site.js?v=861329c727" defer></script>
-</head><body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=70ef01f235">
+<script src="/assets/js/site.js?v=89a728e1f9" defer></script>
+</head>
+<body class="">
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="Huurre Studio, home">
-      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" aria-hidden="true"><path d="M8 46H56M14 46 19 37M23 46 31.5 31.3M32 46 43 27M41 46 49 32.1M50 46 54 39.1"/></svg>
-      Huurre <span>Studio</span>
-    </a>
-    <nav class="nav" aria-label="Main">
-      <details class="menu">
-        <summary>Games <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-        <ul class="menu-list">
-          <li><a href="/deep-signal/">
-            <img src="/assets/deep-signal/icon.png" width="256" height="256" alt="">
-            <span><strong>Deep Signal</strong><small>Space Shooter</small></span>
-          </a></li>
-          <li><a href="/goat-bash/">
-            <img src="/assets/goat-bash/icon.png" width="256" height="256" alt="">
-            <span><strong>Goat Bash</strong><small>Fjord Trolls</small></span>
-          </a></li>
-          <li><a href="/disc-golf-wilds/">
-            <img src="/assets/disc-golf-wilds/icon.png" width="256" height="256" alt="">
-            <span><strong>Disc Golf Wilds</strong><small>3D Disc Golf</small></span>
-          </a></li>
-          <li><a href="/farkle/">
-            <img src="/assets/farkle/icon.png" width="256" height="256" alt="">
-            <span><strong>Farkle</strong><small>Classic Dice Game</small></span>
-          </a></li>
-          <li class="menu-all"><a href="/#games">All games</a></li>
-        </ul>
-      </details>
-      <details class="menu">
-        <summary>Apps <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-        <ul class="menu-list">
-          <li><a href="/kalimba/">
-            <img src="/assets/kalimba/icon.png" width="256" height="256" alt="">
-            <span><strong>Kalimba</strong><small>Songs, Tabs &amp; Tuner</small></span>
-          </a></li>
-          <li><a href="/ocarina/">
-            <img src="/assets/ocarina/icon.png" width="256" height="256" alt="">
-            <span><strong>Ocarina</strong><small>Songs &amp; Fingerings</small></span>
-          </a></li>
-          <li><a href="/harmonica/">
-            <img src="/assets/harmonica/icon.png" width="256" height="256" alt="">
-            <span><strong>Harmonica</strong><small>Tabs &amp; Bend Trainer</small></span>
-          </a></li>
-          <li><a href="/guzheng/">
-            <img src="/assets/guzheng/icon.png" width="256" height="256" alt="">
-            <span><strong>Guzheng</strong><small>Real Chinese Zither</small></span>
-          </a></li>
-          <li><a href="/koto/">
-            <img src="/assets/koto/icon.png" width="256" height="256" alt="">
-            <span><strong>Koto</strong><small>Japanese Zither &amp; Songs</small></span>
-          </a></li>
-          <li class="menu-all"><a href="/#apps">All apps</a></li>
-        </ul>
-      </details>
-      <a href="/support/">Support</a>
-    </nav>
+  <div class="wrap site-header-row">
+    <a class="brand" href="/" rel="home" aria-label="Huurre Studio, home"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" aria-hidden="true"><path d="M8 46H56M14 46 19 37M23 46 31.5 31.3M32 46 43 27M41 46 49 32.1M50 46 54 39.1"/></svg><span translate="no">Huurre <span>Studio</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="/games/">Games</a><a href="/apps/">Apps</a><a href="/support/">Support</a></nav>
+    <form class="search search--header" action="/search/" method="get" role="search">
+      <label class="visually-hidden" for="q-header">Search games and apps</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="q-header" name="q" type="search" placeholder="Search 20 games and apps…" autocomplete="off" spellcheck="false" enterkeyhint="search" data-suggest>
+      <kbd aria-hidden="true">/</kbd>
+    </form>
   </div>
 </header>
-
 <main id="main">
-  <section>
-    <div class="wrap">
-      <h1>Page not found.</h1>
-      <p class="lede">The page you were looking for isn't here.</p>
-      <div class="btns"><a class="btn btn-primary" href="/">Back to home</a><a class="btn btn-ghost" href="/#games">See our games</a></div>
+  <section class="page-head page-head--tall">
+    <div class="wrap narrow">
+      <h1>Page not found</h1>
+      <p class="lede">The page you were looking for isn't here. It may have moved, or the address may be mistyped.</p>
+      <form class="search search--404" action="/search/" method="get" role="search">
+      <label class="visually-hidden" for="q-404">Search games and apps</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="q-404" name="q" type="search" placeholder="Search games and apps…" autocomplete="off" spellcheck="false" enterkeyhint="search" data-suggest>
+      
+    </form>
+      <p><a class="more-link" href="/">Back to the home page <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
     </div>
   </section>
 </main>
-
 <footer class="site-footer">
   <div class="wrap">
-    <p style="margin:0">© 2026 Huurre Studio · <a href="mailto:hello@huurrestudio.com">hello@huurrestudio.com</a></p>
-    <nav aria-label="Footer">
-      <a href="/#games">Games</a><a href="/#apps">Apps</a>
-      <a href="/support/">Support</a>
-      <a href="/privacy/">Privacy Policy</a>
-    </nav>
+    <div class="footer-brand">
+      <a class="brand" href="/" aria-label="Huurre Studio, home"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" aria-hidden="true"><path d="M8 46H56M14 46 19 37M23 46 31.5 31.3M32 46 43 27M41 46 49 32.1M50 46 54 39.1"/></svg><span translate="no">Huurre <span>Studio</span></span></a>
+      <p>Small games and apps, made with care.</p>
+      <p><a href="mailto:hello@huurrestudio.com">hello@huurrestudio.com</a></p>
+    </div>
+    <nav aria-label="Genres"><h2>Browse</h2><ul><li><a href="/games/card/">Card games</a></li><li><a href="/games/board/">Board games</a></li><li><a href="/games/dice/">Dice games</a></li><li><a href="/games/puzzle/">Puzzle games</a></li><li><a href="/games/word/">Word games</a></li><li><a href="/games/sports/">Sports games</a></li><li><a href="/games/arcade/">Arcade games</a></li><li><a href="/games/party/">Party games</a></li><li><a href="/games/family/">Family games</a></li><li><a href="/apps/music/">Music apps</a></li></ul></nav>
+    <nav aria-label="Studio"><h2>Studio</h2><ul>
+      <li><a href="/games/">All games</a></li><li><a href="/apps/">All apps</a></li><li><a href="/a-z/">A–Z</a></li>
+      <li><a href="/support/">Support</a></li><li><a href="/privacy/">Privacy Policy</a></li></ul></nav>
   </div>
+  <div class="wrap footer-legal"><p>© 2026 Huurre Studio</p></div>
 </footer>
 </body>
 </html>
